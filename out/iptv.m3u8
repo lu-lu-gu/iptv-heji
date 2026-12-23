@@ -11077,6 +11077,8 @@ http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv1hd/600/index.m3u8?msisd
 http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv1hd/600/index.m3u8?msisdn=20261222111330e0683c1583f64f4099a318689c234484&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261222111330&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=218.28.233.106&SecurityKey=20261222111330&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=561bf8346dd391c3abb35740b4b84d43
 #EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-1 综合.png" group-title="央视频道",CCTV-1 综合
 http://45.192.97.170:8880/play/387669.m3u8
+#EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-1 综合.png" group-title="央视频道",CCTV-1 综合
+http://106.115.27.69:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-2 财经" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-2 财经.png" group-title="央视频道",CCTV-2 财经
 http://sagrad.org:8181/3m1080p/cctv2hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-2 财经" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-2 财经.png" group-title="央视频道",CCTV-2 财经
@@ -11533,6 +11535,8 @@ http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv2hd/600/index.m3u8?msisd
 http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv2hd/600/index.m3u8?msisdn=20261222120050b82958afa4c64cd188390a30055cdebc&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20261222120050&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=218.28.233.106&SecurityKey=20261222120050&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8b449d264c0e1889eafd5cd2d0607d31
 #EXTINF:-1 tvg-name="CCTV-2 财经" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-2 财经.png" group-title="央视频道",CCTV-2 财经
 http://45.192.97.170:8880/play/387670.m3u8
+#EXTINF:-1 tvg-name="CCTV-2 财经" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-2 财经.png" group-title="央视频道",CCTV-2 财经
+http://106.115.27.69:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-3 综艺" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-3 综艺.png" group-title="央视频道",CCTV-3 综艺
 https://php.jdshipin.com/TVOD/iptv.php?id=cctv3
 #EXTINF:-1 tvg-name="CCTV-3 综艺" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-3 综艺.png" group-title="央视频道",CCTV-3 综艺
@@ -11969,6 +11973,8 @@ http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv3hd/1000/index.m3u8?
 http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv3hd/1000/index.m3u8?msisdn=202612221131340366ca44688941e187179880cdf2b7c3&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20261222113134&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=218.28.233.106&SecurityKey=20261222113134&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=9fd27a43f98b33119eac5cf8fe9412db
 #EXTINF:-1 tvg-name="CCTV-3 综艺" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-3 综艺.png" group-title="央视频道",CCTV-3 综艺
 http://45.192.97.170:8880/play/387671.m3u8
+#EXTINF:-1 tvg-name="CCTV-3 综艺" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-3 综艺.png" group-title="央视频道",CCTV-3 综艺
+http://106.115.27.69:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-4 中文国际" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-4 中文国际.png" group-title="央视频道",CCTV-4 中文国际
 http://124.235.218.154:8800/rtp/239.37.0.34:5540
 #EXTINF:-1 tvg-name="CCTV-4 中文国际" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-4 中文国际.png" group-title="央视频道",CCTV-4 中文国际
@@ -12665,6 +12671,8 @@ http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv4hd/600/index.m3u8?msisd
 http://45.192.97.170:8880/play/387672.m3u8
 #EXTINF:-1 tvg-name="CCTV-4 中文国际" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-4 中文国际.png" group-title="央视频道",CCTV-4 中文国际
 http://45.192.97.170:8880/play/387688.m3u8
+#EXTINF:-1 tvg-name="CCTV-4 中文国际" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-4 中文国际.png" group-title="央视频道",CCTV-4 中文国际
+http://106.115.27.69:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-5 体育" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-5 体育.png" group-title="央视频道",CCTV-5 体育
 https://piccpndali.v.myalicdn.com/audio/cctv5_2.m3u8
 #EXTINF:-1 tvg-name="CCTV-5 体育" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-5 体育.png" group-title="央视频道",CCTV-5 体育
@@ -13361,6 +13369,8 @@ http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5hdnew/600/index.m3u8?ms
 http://45.192.97.170:8880/play/387673.m3u8
 #EXTINF:-1 tvg-name="CCTV-5 体育" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-5 体育.png" group-title="央视频道",CCTV-5 体育
 http://45.192.97.170:8880/play/387674.m3u8
+#EXTINF:-1 tvg-name="CCTV-5 体育" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-5 体育.png" group-title="央视频道",CCTV-5 体育
+http://106.115.27.69:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-5+ 体育赛事" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-5+ 体育赛事.png" group-title="央视频道",CCTV-5+ 体育赛事
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476888.m3u8
 #EXTINF:-1 tvg-name="CCTV-5+ 体育赛事" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-5+ 体育赛事.png" group-title="央视频道",CCTV-5+ 体育赛事
@@ -13907,6 +13917,8 @@ http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv6hd/1000/index.m3u8?
 http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv6hd/1000/index.m3u8?msisdn=202612221202440ab08e0447814c65a6948e594cd37ffb&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261222120244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=218.28.233.106&SecurityKey=20261222120244&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f99d2e93d5418ae2591eb0b6caeccf15
 #EXTINF:-1 tvg-name="CCTV-6 电影" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-6 电影.png" group-title="央视频道",CCTV-6 电影
 http://45.192.97.170:8880/play/387675.m3u8
+#EXTINF:-1 tvg-name="CCTV-6 电影" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-6 电影.png" group-title="央视频道",CCTV-6 电影
+http://106.115.27.69:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-7 国防军事" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-7 国防军事.png" group-title="央视频道",CCTV-7 国防军事
 http://38.75.136.137:98/gslb/dsdqca/sswshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="CCTV-7 国防军事" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-7 国防军事.png" group-title="央视频道",CCTV-7 国防军事
@@ -14471,6 +14483,8 @@ http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv7hd/50/index.m3
 http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv7hd/50/index.m3u8?msisdn=2026122214010642a49ad607254818a840604d015408a1&mdspid=&spid=699004&netType=0&sid=5501083622&pid=2028597139&timestamp=20261222140106&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168121&ParentNodeID=-99&assertID=5501083622&client_ip=218.28.233.106&SecurityKey=20261222140106&promotionId=&mvid=5102910278&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=1c9760b1acaff2b08ee458277f9a57f4
 #EXTINF:-1 tvg-name="CCTV-7 国防军事" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-7 国防军事.png" group-title="央视频道",CCTV-7 国防军事
 http://45.192.97.170:8880/play/387676.m3u8
+#EXTINF:-1 tvg-name="CCTV-7 国防军事" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-7 国防军事.png" group-title="央视频道",CCTV-7 国防军事
+http://106.115.27.69:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-8 电视剧" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-8 电视剧.png" group-title="央视频道",CCTV-8 电视剧
 http://107.150.60.122/live//cctv8hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-8 电视剧" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-8 电视剧.png" group-title="央视频道",CCTV-8 电视剧
@@ -14915,6 +14929,8 @@ http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv8hd/1000/index.m3u8?
 http://45.192.97.170:8880/play/387677.m3u8
 #EXTINF:-1 tvg-name="CCTV-8 电视剧" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-8 电视剧.png" group-title="央视频道",CCTV-8 电视剧
 http://45.192.97.170:8880/play/387689.m3u8
+#EXTINF:-1 tvg-name="CCTV-8 电视剧" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-8 电视剧.png" group-title="央视频道",CCTV-8 电视剧
+http://106.115.27.69:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-9 纪录" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-9 纪录.png" group-title="央视频道",CCTV-9 纪录
 https://php.jdshipin.com/TVOD/iptv.php?id=cctv9
 #EXTINF:-1 tvg-name="CCTV-9 纪录" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-9 纪录.png" group-title="央视频道",CCTV-9 纪录
@@ -15387,6 +15403,8 @@ http://go.kdsvip.top/ysp/cctv9
 http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv9hd/50/index.m3u8?msisdn=202612221200434fd0eef7ceaf49d68a41a7f838878098&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20261222120043&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=218.28.233.106&SecurityKey=20261222120043&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=031b872ace297d56e954dc83b7dd706f
 #EXTINF:-1 tvg-name="CCTV-9 纪录" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-9 纪录.png" group-title="央视频道",CCTV-9 纪录
 http://45.192.97.170:8880/play/387678.m3u8
+#EXTINF:-1 tvg-name="CCTV-9 纪录" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-9 纪录.png" group-title="央视频道",CCTV-9 纪录
+http://106.115.27.69:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-10 科教" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-10 科教.png" group-title="央视频道",CCTV-10 科教
 http://38.75.136.137:98/gslb/dsdqca/snwshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="CCTV-10 科教" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-10 科教.png" group-title="央视频道",CCTV-10 科教
@@ -15853,6 +15871,8 @@ http://60.13.52.236:65500/newlive/live/hls/10/live.m3u8
 http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv10hd/1000/index.m3u8?msisdn=202612221201189893db704cfe41eba66e55616c096385&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261222120118&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=218.28.233.106&SecurityKey=20261222120118&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f6efcd77ac01b8a9084fc440ed3269a6
 #EXTINF:-1 tvg-name="CCTV-10 科教" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-10 科教.png" group-title="央视频道",CCTV-10 科教
 http://45.192.97.170:8880/play/387679.m3u8
+#EXTINF:-1 tvg-name="CCTV-10 科教" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-10 科教.png" group-title="央视频道",CCTV-10 科教
+http://106.115.27.69:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-11 戏曲" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-11 戏曲.png" group-title="央视频道",CCTV-11 戏曲
 http://sagrad.org:8181/3m1080p/cctv11.m3u8
 #EXTINF:-1 tvg-name="CCTV-11 戏曲" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-11 戏曲.png" group-title="央视频道",CCTV-11 戏曲
@@ -16297,6 +16317,8 @@ http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv11hd
 http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cctv11hd/50/20200103/index.m3u8?msisdn=202612221402449db1da47868c40bb9f0130e9ef434c57&mdspid=&spid=699004&netType=0&sid=5500988610&pid=2028597139&timestamp=20261222140244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=667987558&ParentNodeID=-99&assertID=5500988610&client_ip=218.28.233.106&SecurityKey=20261222140244&promotionId=&mvid=5102751362&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=d8ea7d7de433e3589f3b94d2d350befe
 #EXTINF:-1 tvg-name="CCTV-11 戏曲" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-11 戏曲.png" group-title="央视频道",CCTV-11 戏曲
 http://45.192.97.170:8880/play/387680.m3u8
+#EXTINF:-1 tvg-name="CCTV-11 戏曲" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-11 戏曲.png" group-title="央视频道",CCTV-11 戏曲
+http://106.115.27.69:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-12 社会与法" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-12 社会与法.png" group-title="央视频道",CCTV-12 社会与法
 http://104.152.209.49:8181/720p/cctv12.m3u8
 #EXTINF:-1 tvg-name="CCTV-12 社会与法" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-12 社会与法.png" group-title="央视频道",CCTV-12 社会与法
@@ -16777,6 +16799,8 @@ http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv12hd/50/index.m
 http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv12hd/50/index.m3u8?msisdn=2026122214024489fb788c8cd04942b12ca3a4af5e57a5&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20261222140244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=218.28.233.106&SecurityKey=20261222140244&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5dcc38284db8212786ef2715a9f8ed08
 #EXTINF:-1 tvg-name="CCTV-12 社会与法" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-12 社会与法.png" group-title="央视频道",CCTV-12 社会与法
 http://45.192.97.170:8880/play/387681.m3u8
+#EXTINF:-1 tvg-name="CCTV-12 社会与法" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-12 社会与法.png" group-title="央视频道",CCTV-12 社会与法
+http://106.115.27.69:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-13 新闻" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-13 新闻.png" group-title="央视频道",CCTV-13 新闻
 http://38.75.136.137:98/gslb/dsdqca/hubwshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="CCTV-13 新闻" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-13 新闻.png" group-title="央视频道",CCTV-13 新闻
@@ -17231,6 +17255,8 @@ http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/cctv13/1000/index.m3u8
 http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/cctv13/1000/index.m3u8?msisdn=20261222132110cce2eb03a9b54aed8234e57a040388e0&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20261222132110&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=218.28.233.106&SecurityKey=20261222132110&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=aedac1c81cc48fa6650a6d3fa121493e
 #EXTINF:-1 tvg-name="CCTV-13 新闻" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-13 新闻.png" group-title="央视频道",CCTV-13 新闻
 http://45.192.97.170:8880/play/387682.m3u8
+#EXTINF:-1 tvg-name="CCTV-13 新闻" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-13 新闻.png" group-title="央视频道",CCTV-13 新闻
+http://106.115.27.69:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-14 少儿" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-14 少儿.png" group-title="央视频道",CCTV-14 少儿
 https://piccpndali.v.myalicdn.com/audio/cctv14_2.m3u8
 #EXTINF:-1 tvg-name="CCTV-14 少儿" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-14 少儿.png" group-title="央视频道",CCTV-14 少儿
@@ -17649,6 +17675,8 @@ http://112.99.193.34:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
 http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv14hd/1000/index.m3u8?msisdn=20261222131020d24bc9736696476f994107ac331c11ab&mdspid=&spid=699004&netType=0&sid=5500212875&pid=2028597139&timestamp=20261222131020&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878440&ParentNodeID=-99&assertID=5500212875&client_ip=218.28.233.106&SecurityKey=20261222131020&promotionId=&mvid=5100001697&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=9e6d537ae64d3d28ab735a8d931055fc
 #EXTINF:-1 tvg-name="CCTV-14 少儿" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-14 少儿.png" group-title="央视频道",CCTV-14 少儿
 http://45.192.97.170:8880/play/387683.m3u8
+#EXTINF:-1 tvg-name="CCTV-14 少儿" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-14 少儿.png" group-title="央视频道",CCTV-14 少儿
+http://106.115.27.69:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-15 音乐" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-15 音乐.png" group-title="央视频道",CCTV-15 音乐
 http://104.152.209.49:8181/720p/cctv15.m3u8
 #EXTINF:-1 tvg-name="CCTV-15 音乐" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-15 音乐.png" group-title="央视频道",CCTV-15 音乐
@@ -18075,6 +18103,8 @@ http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv15hd/50/index.m
 http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv15hd/50/index.m3u8?msisdn=20261222140244dbe4ae8bc1ed4adca2f4846c2e1109fb&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261222140244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=218.28.233.106&SecurityKey=20261222140244&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=2029e0c74e6abd4900a792a1957427ee
 #EXTINF:-1 tvg-name="CCTV-15 音乐" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-15 音乐.png" group-title="央视频道",CCTV-15 音乐
 http://45.192.97.170:8880/play/387684.m3u8
+#EXTINF:-1 tvg-name="CCTV-15 音乐" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-15 音乐.png" group-title="央视频道",CCTV-15 音乐
+http://106.115.27.69:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-16 奥林匹克" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-16 奥林匹克.png" group-title="央视频道",CCTV-16 奥林匹克
 https://epg.pw/stream/c1beb2abcba5aef09c2f58efc3ca84b76de2c7b9cf60762b0d79772d9e70d454.m3u8
 #EXTINF:-1 tvg-name="CCTV-16 奥林匹克" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-16 奥林匹克.png" group-title="央视频道",CCTV-16 奥林匹克
@@ -18463,6 +18493,8 @@ http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv17hd/50/index.m
 http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv17hd/50/index.m3u8?msisdn=20261222140244c13f5e2a01524c29ba3f0fdc61b34fe6&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20261222140244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=218.28.233.106&SecurityKey=20261222140244&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5ec15766c3a97bdb8f98fa6e49d0d746
 #EXTINF:-1 tvg-name="CCTV-17 农业农村" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-17 农业农村.png" group-title="央视频道",CCTV-17 农业农村
 http://45.192.97.170:8880/play/387687.m3u8
+#EXTINF:-1 tvg-name="CCTV-17 农业农村" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-17 农业农村.png" group-title="央视频道",CCTV-17 农业农村
+http://106.115.27.69:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV4576" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV4576.png" group-title="央视频道",CCTV4576
 https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 #EXTINF:-1 tvg-name="CCTV兵器科技" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV兵器科技.png" group-title="央视频道",CCTV兵器科技
@@ -19553,6 +19585,8 @@ http://112.99.193.34:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
 http://120.238.84.45:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/安徽卫视.png" group-title="卫视频道",安徽卫视
 http://45.192.97.170:8880/play/387717.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/安徽卫视.png" group-title="卫视频道",安徽卫视
+http://106.115.27.69:9901/tsfile/live/faacts/0130_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="澳门卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/澳门卫视.png" group-title="卫视频道",澳门卫视
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=as
 #EXTINF:-1 tvg-name="澳亚卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/澳亚卫视.png" group-title="卫视频道",澳亚卫视
@@ -20523,6 +20557,8 @@ http://206.187.210.30/sf/yt.php?l=1&type=play&id=cqwshd
 http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=202612221402517efa5ddc38604499bf2eed40484584c4&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261222140251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=218.28.233.106&SecurityKey=20261222140251&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=fdd6a3d3b4ea1ba9a757d91645f23857
 #EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/重庆卫视.png" group-title="卫视频道",重庆卫视
 http://45.192.97.170:8880/play/387709.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/重庆卫视.png" group-title="卫视频道",重庆卫视
+http://106.115.27.69:9901/tsfile/live/faacts/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/大湾区卫视.png" group-title="卫视频道",大湾区卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708866.m3u8
 #EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/大湾区卫视.png" group-title="卫视频道",大湾区卫视
@@ -21317,6 +21353,8 @@ http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/dongnanws/50/20230724/index.
 http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/dongnanws/50/20230724/index.m3u8?msisdn=202612221202453ac514cf473c4684bcd5e51ccda22dca&mdspid=&spid=600717&netType=0&sid=5910022182&pid=2028597139&timestamp=20261222120245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=849116810&ParentNodeID=-99&assertID=5910022182&client_ip=218.28.233.106&SecurityKey=20261222120245&promotionId=&mvid=5900006229&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=432caa37fac64694ace675298e8a458b
 #EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/东南卫视.png" group-title="卫视频道",东南卫视
 http://45.192.97.170:8880/play/387713.m3u8
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/东南卫视.png" group-title="卫视频道",东南卫视
+http://106.115.27.69:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="凤凰卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/凤凰卫视.png" group-title="卫视频道",凤凰卫视
 http://api.kkitv.itv888.vip:8080/streams/vny1wblsnch/index.m3u8
 #EXTINF:-1 tvg-name="凤凰卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/凤凰卫视.png" group-title="卫视频道",凤凰卫视
@@ -21789,6 +21827,8 @@ http://206.187.210.30/sf/yt.php?l=1&type=play&id=gsws
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=gswshd
 #EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/甘肃卫视.png" group-title="卫视频道",甘肃卫视
 http://118.193.115.2:9901/tsfile/live/0139_2.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/甘肃卫视.png" group-title="卫视频道",甘肃卫视
+http://106.115.27.69:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/广东卫视.png" group-title="卫视频道",广东卫视
 http://173.208.212.130:8181/720p/gdws4k.m3u8
 #EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/广东卫视.png" group-title="卫视频道",广东卫视
@@ -22233,6 +22273,8 @@ https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m
 http://hlsztemgsplive.miguvideo.com:8080/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=20261222134433c9cb64bb8fbd4b10b56936070fae2156&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261222134433&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=218.28.233.106&SecurityKey=20261222134433&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c54cd48b34882aac96061da63af943f5
 #EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/广东卫视.png" group-title="卫视频道",广东卫视
 http://45.192.97.170:8880/play/387705.m3u8
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/广东卫视.png" group-title="卫视频道",广东卫视
+http://106.115.27.69:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/广西卫视.png" group-title="卫视频道",广西卫视
 http://173.208.212.130:8181/720p/gxwshd.m3u8
 #EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/广西卫视.png" group-title="卫视频道",广西卫视
@@ -22529,6 +22571,8 @@ http://206.187.210.30/sf/yt.php?l=0&type=play&id=gxws
 http://111.61.236.247:9081/hls/44/index.m3u8
 #EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/广西卫视.png" group-title="卫视频道",广西卫视
 http://45.192.97.170:8880/play/387706.m3u8
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/广西卫视.png" group-title="卫视频道",广西卫视
+http://106.115.27.69:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/贵州卫视.png" group-title="卫视频道",贵州卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708850.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/贵州卫视.png" group-title="卫视频道",贵州卫视
@@ -22847,6 +22891,8 @@ http://206.187.210.30/sf/yt.php?l=0&type=play&id=gzws
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/贵州卫视.png" group-title="卫视频道",贵州卫视
 http://45.192.97.170:8880/play/387714.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/贵州卫视.png" group-title="卫视频道",贵州卫视
+http://106.115.27.69:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/海南卫视.png" group-title="卫视频道",海南卫视
 http://116.237.170.51:7788/947472502
 #EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/海南卫视.png" group-title="卫视频道",海南卫视
@@ -23617,6 +23663,8 @@ http://206.187.210.30/sf/yt.php?l=1&type=play&id=hewshd
 http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/hbws/50/20251225/index.m3u8?msisdn=20261222120104c042467fca6c432db02065cf0a51ae33&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261222120104&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=218.28.233.106&SecurityKey=20261222120104&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=908e82a420add8f59e151c17c4e81de4
 #EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/河北卫视.png" group-title="卫视频道",河北卫视
 http://45.192.97.170:8880/play/387718.m3u8
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/河北卫视.png" group-title="卫视频道",河北卫视
+http://106.115.27.69:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/河南卫视.png" group-title="卫视频道",河南卫视
 http://113.96.132.26/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=2eb24bce43c417dd32b8b49ee87b2189&wsTime=1796846920&wsSession=6404212ed68bf958b18531e2-179683252119913&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295647665378219
 #EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/河南卫视.png" group-title="卫视频道",河南卫视
@@ -24023,6 +24071,8 @@ http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playl
 http://hlsztemgsplive.miguvideo.com:8080/wd-henanwssd-600/index.m3u8?msisdn=20261222140250c0c291cdd8964967b8b1f5e0034bca3a&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261222140250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=218.28.233.106&SecurityKey=20261222140250&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b3e1b23303ce82beb187dd6294c1e979
 #EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/河南卫视.png" group-title="卫视频道",河南卫视
 http://45.192.97.170:8880/play/387712.m3u8
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/河南卫视.png" group-title="卫视频道",河南卫视
+http://106.115.27.69:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
 https://epg.pw/stream/c6c1262d0b35e59eac22bf513395f00f8b60cc5eab41f598412cdf8269312f32.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
@@ -24795,6 +24845,8 @@ http://36.136.38.87:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/hubeiwshd/1000/index.m3u8?msisdn=2026122212003195fa3e4a0d9544f1af606cb36d8e4a5b&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261222120031&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=218.28.233.106&SecurityKey=20261222120031&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=78dde1d42fce93339756835df63d8fe4
 #EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/湖北卫视.png" group-title="卫视频道",湖北卫视
 http://45.192.97.170:8880/play/387704.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/湖北卫视.png" group-title="卫视频道",湖北卫视
+http://106.115.27.69:9901/tsfile/live/faacts/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
 http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
@@ -25417,6 +25469,8 @@ http://206.187.210.30/sf/yt.php?l=1&type=play&id=jlwshd
 http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=20261222140250829f5822dee640b7af26d738a5a3dd02&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261222140250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=218.28.233.106&SecurityKey=20261222140250&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8bc47286c01e61810c53662a6fa51044
 #EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/吉林卫视.png" group-title="卫视频道",吉林卫视
 http://45.192.97.170:8880/play/387721.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/吉林卫视.png" group-title="卫视频道",吉林卫视
+http://106.115.27.69:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/江苏卫视.png" group-title="卫视频道",江苏卫视
 http://74.91.26.218:82/live/jswshd.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/江苏卫视.png" group-title="卫视频道",江苏卫视
@@ -26263,6 +26317,8 @@ http://118.193.115.2:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jxwshd/50/20190820/index.m3u8?msisdn=202612221402506052d39b2f754096a57200e10491619d&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261222140250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=218.28.233.106&SecurityKey=20261222140250&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5168e1976ae87304046371dd0f286cd0
 #EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/江西卫视.png" group-title="卫视频道",江西卫视
 http://45.192.97.170:8880/play/387715.m3u8
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/江西卫视.png" group-title="卫视频道",江西卫视
+http://106.115.27.69:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="教育卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/教育卫视.png" group-title="卫视频道",教育卫视
 http://45.192.97.170:8880/play/5176.m3u8
 #EXTINF:-1 tvg-name="教育卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/教育卫视.png" group-title="卫视频道",教育卫视
@@ -26771,6 +26827,8 @@ http://206.187.210.30/sf/yt.php?l=1&type=play&id=lnwshd
 http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/liaoningwshd/1000/index.m3u8?msisdn=2026122214025033e6f406521c41b68a6d93a30d9808fc&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261222140250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=218.28.233.106&SecurityKey=20261222140250&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=0c0df2511849e78dac447772d48cde77
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/辽宁卫视.png" group-title="卫视频道",辽宁卫视
 http://45.192.97.170:8880/play/387716.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/辽宁卫视.png" group-title="卫视频道",辽宁卫视
+http://106.115.27.69:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="龙江卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/龙江卫视.png" group-title="卫视频道",龙江卫视
 http://45.192.97.170:8880/play/4561.m3u8
 #EXTINF:-1 tvg-name="旅游卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/旅游卫视.png" group-title="卫视频道",旅游卫视
@@ -27853,6 +27911,8 @@ http://hlsztemgsplive.miguvideo.com:8080/envivo_w/2018/SD/qinghai/1000/index.m3u
 http://hlsztemgsplive.miguvideo.com:8080/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=20261222140250a69095a498a7415185f038f88c579837&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261222140250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=218.28.233.106&SecurityKey=20261222140250&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=9659f4f667d2e40e63c534dd38d228f4
 #EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/青海卫视.png" group-title="卫视频道",青海卫视
 http://45.192.97.170:8880/play/387727.m3u8
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/青海卫视.png" group-title="卫视频道",青海卫视
+http://106.115.27.69:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="人间卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/人间卫视.png" group-title="卫视频道",人间卫视
 http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
 #EXTINF:-1 tvg-name="人间卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/人间卫视.png" group-title="卫视频道",人间卫视
@@ -28517,6 +28577,8 @@ http://36.136.38.87:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
 http://120.238.84.45:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/山东卫视.png" group-title="卫视频道",山东卫视
 http://45.192.97.170:8880/play/387719.m3u8
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/山东卫视.png" group-title="卫视频道",山东卫视
+http://106.115.27.69:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/山西卫视.png" group-title="卫视频道",山西卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708874.m3u8
 #EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/山西卫视.png" group-title="卫视频道",山西卫视
@@ -28819,6 +28881,8 @@ https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
 http://60.13.52.236:65500/newlive/live/hls/47/live.m3u8
 #EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/山西卫视.png" group-title="卫视频道",山西卫视
 http://45.192.97.170:8880/play/387726.m3u8
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/山西卫视.png" group-title="卫视频道",山西卫视
+http://106.115.27.69:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/陕西卫视.png" group-title="卫视频道",陕西卫视
 http://204.12.221.218:8181/3m1080p/snwshd.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/陕西卫视.png" group-title="卫视频道",陕西卫视
@@ -29165,6 +29229,8 @@ http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/shan3xiws/50/20220809/index.
 http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/shan3xiws/50/20220809/index.m3u8?msisdn=202612221202449fc4c70fbad44c1bb3238027202ead50&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261222120244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=218.28.233.106&SecurityKey=20261222120244&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3c7309acdf0af958d3df9d688ed834c2
 #EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/陕西卫视.png" group-title="卫视频道",陕西卫视
 http://45.192.97.170:8880/play/387722.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/陕西卫视.png" group-title="卫视频道",陕西卫视
+http://106.115.27.69:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="上海卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/上海卫视.png" group-title="卫视频道",上海卫视
 http://120.76.248.139/live/bfgd/4200000093.m3u8
 #EXTINF:-1 tvg-name="上海卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/上海卫视.png" group-title="卫视频道",上海卫视
@@ -29889,6 +29955,8 @@ https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
 http://180.113.167.105:60001/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/四川卫视.png" group-title="卫视频道",四川卫视
 http://45.192.97.170:8880/play/387711.m3u8
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/四川卫视.png" group-title="卫视频道",四川卫视
+http://106.115.27.69:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/天津卫视.png" group-title="卫视频道",天津卫视
 http://173.208.212.130:8181/720p/tjwshd.m3u8
 #EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/天津卫视.png" group-title="卫视频道",天津卫视
@@ -30999,6 +31067,8 @@ http://206.187.210.30/sf/yt.php?l=1&type=play&id=ynwshd
 http://173.208.212.130:8181/720p/ynwshd.m3u8
 #EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/云南卫视.png" group-title="卫视频道",云南卫视
 http://45.192.97.170:8880/play/387725.m3u8
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/云南卫视.png" group-title="卫视频道",云南卫视
+http://106.115.27.69:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
 https://iptv.catvod.com/catvod.php?id=zjws
 #EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
@@ -32383,6 +32453,8 @@ http://45.192.97.170:8880/play/363316.m3u8
 http://45.192.97.170:8880/play/370727.m3u8
 #EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/金鹰卡通.png" group-title="少儿动画",金鹰卡通
 http://125.43.247.137:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/金鹰卡通.png" group-title="少儿动画",金鹰卡通
+http://106.115.27.69:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="金鷹卡通" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/金鷹卡通.png" group-title="少儿动画",金鷹卡通
 http://45.192.97.170:8880/play/344302.m3u8
 #EXTINF:-1 tvg-name="经典动画大集合" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/经典动画大集合.png" group-title="少儿动画",经典动画大集合
@@ -32603,6 +32675,8 @@ http://45.192.97.170:8880/play/5201.m3u8
 http://1.198.67.15:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/卡酷少儿.png" group-title="少儿动画",卡酷少儿
 http://49.234.31.101:7316/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/卡酷少儿.png" group-title="少儿动画",卡酷少儿
+http://106.115.27.69:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="开心锤锤动漫" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/开心锤锤动漫.png" group-title="少儿动画",开心锤锤动漫
 http://live.nctv.top/douyu1.php?id=9018297
 #EXTINF:-1 tvg-name="开心锤锤动漫" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/开心锤锤动漫.png" group-title="少儿动画",开心锤锤动漫
@@ -33537,6 +33611,8 @@ http://183.10.180.87:9901/tsfile/live/1082_1.m3u8?key=txiptv&playlive=1&authid=0
 http://183.10.180.102:9901/tsfile/live/1082_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="第一剧场" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/第一剧场.png" group-title="影视频道",第一剧场
 http://106.115.27.246:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="第一剧场" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/第一剧场.png" group-title="影视频道",第一剧场
+http://106.115.27.69:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="碟战剧场" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/碟战剧场.png" group-title="影视频道",碟战剧场
 http://45.192.97.170:8880/play/227539.m3u8
 #EXTINF:-1 tvg-name="碟战剧场" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/碟战剧场.png" group-title="影视频道",碟战剧场
@@ -34073,6 +34149,8 @@ http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/ydcmc/50/20251225/index.m3u8
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=52a517c2efdec6bd33dbd67881b964a0&wsTime=1797933820
 #EXTINF:-1 tvg-name="梨园" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/梨园.png" group-title="其他频道",梨园
 http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/ydcmc/50/20251225/index.m3u8?msisdn=20261222120257b51d979859e746999c7300dbb86a3b9b&mdspid=&spid=600697&netType=0&sid=5910022344&pid=2028597139&timestamp=20261222120257&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=961930369&ParentNodeID=-99&assertID=5910022344&client_ip=218.28.233.106&SecurityKey=20261222120257&promotionId=&mvid=5900006785&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=11cbbd6707f3ee506ff95aafd8b79010
+#EXTINF:-1 tvg-name="梨园" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/梨园.png" group-title="其他频道",梨园
+http://106.115.27.69:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="岭南戏曲" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/岭南戏曲.png" group-title="其他频道",岭南戏曲
 http://45.192.97.170:8880/play/375.m3u8
 #EXTINF:-1 tvg-name="陕西戏曲广播" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/陕西戏曲广播.png" group-title="其他频道",陕西戏曲广播
@@ -35479,6 +35557,8 @@ http://45.192.97.170:8880/play/5519.m3u8
 http://45.192.97.170:8880/play/5720.m3u8
 #EXTINF:-1 tvg-name="中国交通" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/中国交通.png" group-title="其他频道",中国交通
 http://45.192.97.170:8880/play/5844.m3u8
+#EXTINF:-1 tvg-name="中国交通" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/中国交通.png" group-title="其他频道",中国交通
+http://106.115.27.69:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="中国功夫" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/中国功夫.png" group-title="其他频道",中国功夫
 http://45.192.97.170:8880/play/3596.m3u8
 #EXTINF:-1 tvg-name="中国天气" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/中国天气.png" group-title="其他频道",中国天气
@@ -39490,75 +39570,153 @@ http://45.192.97.170:8880/play/11596.m3u8
 #EXTINF:-1 tvg-name="经典剧集" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/经典剧集.png" group-title="其他频道",经典剧集
 http://www.goodiptv.club/douyu/6863367
 #EXTINF:-1 tvg-name="CCTV-1" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-1.png" group-title="央视频道",CCTV-1
-http://106.115.27.69:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-1" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-1.png" group-title="央视频道",CCTV-1
+http://106.115.27.64:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-2" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-2.png" group-title="央视频道",CCTV-2
-http://106.115.27.69:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-2" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-2.png" group-title="央视频道",CCTV-2
+http://106.115.27.64:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-3" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-3.png" group-title="央视频道",CCTV-3
-http://106.115.27.69:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+http://106.115.27.64:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-3" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-3.png" group-title="央视频道",CCTV-3
+http://1.198.67.218:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-4" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-4.png" group-title="央视频道",CCTV-4
-http://106.115.27.69:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+http://106.115.27.64:9901/tsfile/live/faacts/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-4" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-4.png" group-title="央视频道",CCTV-4
+http://1.198.67.218:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-5" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-5.png" group-title="央视频道",CCTV-5
-http://106.115.27.69:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-5" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-5.png" group-title="央视频道",CCTV-5
+http://106.115.27.64:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-6" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-6.png" group-title="央视频道",CCTV-6
-http://106.115.27.69:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-6" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-6.png" group-title="央视频道",CCTV-6
+http://106.115.27.64:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-7" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-7.png" group-title="央视频道",CCTV-7
-http://106.115.27.69:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+http://106.115.27.64:9901/tsfile/live/faacts/1031_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-8" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-8.png" group-title="央视频道",CCTV-8
-http://106.115.27.69:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-8" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-8.png" group-title="央视频道",CCTV-8
+http://106.115.27.64:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-9" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-9.png" group-title="央视频道",CCTV-9
-http://106.115.27.69:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-9" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-9.png" group-title="央视频道",CCTV-9
+http://106.115.27.64:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-10" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-10.png" group-title="央视频道",CCTV-10
-http://106.115.27.69:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-10" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-10.png" group-title="央视频道",CCTV-10
+http://106.115.27.64:9901/tsfile/live/faacts/1034_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-11" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-11.png" group-title="央视频道",CCTV-11
-http://106.115.27.69:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-11" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-11.png" group-title="央视频道",CCTV-11
+http://106.115.27.64:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-12" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-12.png" group-title="央视频道",CCTV-12
-http://106.115.27.69:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-12" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-12.png" group-title="央视频道",CCTV-12
+http://106.115.27.64:9901/tsfile/live/faacts/1036_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-13" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-13.png" group-title="央视频道",CCTV-13
-http://106.115.27.69:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-13" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-13.png" group-title="央视频道",CCTV-13
+http://106.115.27.64:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-14" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-14.png" group-title="央视频道",CCTV-14
-http://106.115.27.69:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-14" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-14.png" group-title="央视频道",CCTV-14
+http://106.115.27.64:9901/tsfile/live/faacts/1038_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-15" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-15.png" group-title="央视频道",CCTV-15
-http://106.115.27.69:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+http://106.115.27.64:9901/tsfile/live/faacts/1039_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-15" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-15.png" group-title="央视频道",CCTV-15
+http://1.198.67.218:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-17" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/CCTV-17.png" group-title="央视频道",CCTV-17
-http://106.115.27.69:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+http://106.115.27.64:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/安徽卫视.png" group-title="卫视频道",安徽卫视
-http://106.115.27.69:9901/tsfile/live/faacts/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/安徽卫视.png" group-title="卫视频道",安徽卫视
+http://106.115.27.64:9901/tsfile/live/faacts/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/北京卫视.png" group-title="卫视频道",北京卫视
+http://1.198.67.218:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/重庆卫视.png" group-title="卫视频道",重庆卫视
-http://106.115.27.69:9901/tsfile/live/faacts/0142_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/甘肃卫视.png" group-title="卫视频道",甘肃卫视
-http://106.115.27.69:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/重庆卫视.png" group-title="卫视频道",重庆卫视
+http://106.115.27.64:9901/tsfile/live/faacts/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/东方卫视.png" group-title="卫视频道",东方卫视
+http://1.198.67.218:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/广东卫视.png" group-title="卫视频道",广东卫视
-http://106.115.27.69:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/广东卫视.png" group-title="卫视频道",广东卫视
+http://106.115.27.64:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/广西卫视.png" group-title="卫视频道",广西卫视
-http://106.115.27.69:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/广西卫视.png" group-title="卫视频道",广西卫视
+http://106.115.27.64:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/贵州卫视.png" group-title="卫视频道",贵州卫视
-http://106.115.27.69:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+http://106.115.27.64:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/贵州卫视.png" group-title="卫视频道",贵州卫视
+http://1.198.67.218:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/河北卫视.png" group-title="卫视频道",河北卫视
-http://106.115.27.69:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/河北卫视.png" group-title="卫视频道",河北卫视
+http://106.115.27.64:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/河南卫视.png" group-title="卫视频道",河南卫视
-http://106.115.27.69:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/河南卫视.png" group-title="卫视频道",河南卫视
+http://106.115.27.64:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
+http://1.198.67.218:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/湖北卫视.png" group-title="卫视频道",湖北卫视
-http://106.115.27.69:9901/tsfile/live/faacts/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+http://106.115.27.64:9901/tsfile/live/faacts/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/湖北卫视.png" group-title="卫视频道",湖北卫视
+http://1.198.67.218:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
+http://1.198.67.218:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/吉林卫视.png" group-title="卫视频道",吉林卫视
-http://106.115.27.69:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/吉林卫视.png" group-title="卫视频道",吉林卫视
+http://106.115.27.64:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/江苏卫视.png" group-title="卫视频道",江苏卫视
+http://1.198.67.218:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/江西卫视.png" group-title="卫视频道",江西卫视
-http://106.115.27.69:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/江西卫视.png" group-title="卫视频道",江西卫视
+http://106.115.27.64:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/辽宁卫视.png" group-title="卫视频道",辽宁卫视
-http://106.115.27.69:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/青海卫视.png" group-title="卫视频道",青海卫视
-http://106.115.27.69:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/辽宁卫视.png" group-title="卫视频道",辽宁卫视
+http://106.115.27.64:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/内蒙古卫视.png" group-title="卫视频道",内蒙古卫视
+http://1.198.67.218:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/宁夏卫视.png" group-title="卫视频道",宁夏卫视
+http://1.198.67.218:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/山东卫视.png" group-title="卫视频道",山东卫视
-http://106.115.27.69:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
+http://106.115.27.64:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/山东卫视.png" group-title="卫视频道",山东卫视
+http://1.198.67.218:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/山西卫视.png" group-title="卫视频道",山西卫视
-http://106.115.27.69:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/山西卫视.png" group-title="卫视频道",山西卫视
+http://106.115.27.64:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/陕西卫视.png" group-title="卫视频道",陕西卫视
-http://106.115.27.69:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/陕西卫视.png" group-title="卫视频道",陕西卫视
+http://106.115.27.64:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/深圳卫视.png" group-title="卫视频道",深圳卫视
+http://1.198.67.218:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/四川卫视.png" group-title="卫视频道",四川卫视
-http://106.115.27.69:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+http://106.115.27.64:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/四川卫视.png" group-title="卫视频道",四川卫视
+http://1.198.67.218:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/天津卫视.png" group-title="卫视频道",天津卫视
+http://1.198.67.218:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/新疆卫视.png" group-title="卫视频道",新疆卫视
+http://1.198.67.218:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/云南卫视.png" group-title="卫视频道",云南卫视
-http://106.115.27.69:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/云南卫视.png" group-title="卫视频道",云南卫视
+http://106.115.27.64:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/东南卫视.png" group-title="卫视频道",东南卫视
-http://106.115.27.69:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/东南卫视.png" group-title="卫视频道",东南卫视
+http://106.115.27.64:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="抖音热歌《大风吹+夜夜夜漫长》" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/抖音热歌《大风吹+夜夜夜漫长》.png" group-title="其他频道",抖音热歌《大风吹+夜夜夜漫长》
 https://vdse.bdstatic.com//13da18e12728e9d7849f6589a3070b4c.mp4
 #EXTINF:-1 tvg-name="拆弹专家1" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/拆弹专家1.png" group-title="其他频道",拆弹专家1
@@ -39776,9 +39934,15 @@ http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/2fea6699d56f4274b5a
 #EXTINF:-1 tvg-name="飞碟之谜2" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/飞碟之谜2.png" group-title="其他频道",飞碟之谜2
 https://hls.cntv.lxdns.com/asp/hls/2000/0303000a/3/default/f0a47e155d32450daa1d36a04fd7d262/2000.m3u8
 #EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/卡酷少儿.png" group-title="少儿动画",卡酷少儿
-http://106.115.27.69:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/金鹰卡通.png" group-title="少儿动画",金鹰卡通
-http://106.115.27.69:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
+http://1.198.67.218:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/优漫卡通.png" group-title="少儿动画",优漫卡通
+http://1.198.67.218:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/哈哈炫动.png" group-title="少儿动画",哈哈炫动
+http://1.198.67.218:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/嘉佳卡通.png" group-title="少儿动画",嘉佳卡通
+http://1.198.67.218:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="4K超清车载劲爆" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/4K超清车载劲爆.png" group-title="其他频道",4K超清车载劲爆
 https://vd2.bdstatic.com/mda-ncg1mhvhiy7fkgzs/sc/cae_h264_delogo/1647481028509277070/mda-ncg1mhvhiy7fkgzs.mp4
 #EXTINF:-1 tvg-name="《人间惊鸿客》" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/《人间惊鸿客》.png" group-title="其他频道",《人间惊鸿客》
@@ -39973,14 +40137,12 @@ https://vdse.bdstatic.com//a28e362e15fa8c361219944bfb59b596.mp4
 https://vdse.bdstatic.com//3d48e45e47836cd75c202ec957260837.mp4
 #EXTINF:-1 tvg-name="龙飘飘經典老歌《后悔爱上你》" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/龙飘飘經典老歌《后悔爱上你》.png" group-title="其他频道",龙飘飘經典老歌《后悔爱上你》
 https://vdse.bdstatic.com//bde5b937e292c240a4322d9719deb98b.mp4
-#EXTINF:-1 tvg-name="2026-12-23 09:04:53" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/2026-12-23 09:04:53.png" group-title="其他频道",2026-12-23 09:04:53
+#EXTINF:-1 tvg-name="2026-12-24 00:20:07" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/2026-12-24 00:20:07.png" group-title="其他频道",2026-12-24 00:20:07
 http://kakaxi.indevs.in/LOGO/Disclaimer.mp4
 #EXTINF:-1 tvg-name="第一剧场" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/第一剧场.png" group-title="影视频道",第一剧场
-http://106.115.27.69:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+http://106.115.27.64:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="梨园" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/梨园.png" group-title="其他频道",梨园
-http://106.115.27.69:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="中国交通" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/中国交通.png" group-title="其他频道",中国交通
-http://106.115.27.69:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
+http://106.115.27.64:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="温州电视台" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/温州电视台.png" group-title="其他频道",温州电视台
 https://ybs.yu7.cc.cd/api/zhejiang?id=wzdt1
 #EXTINF:-1 tvg-name="丽水庆元电视台" tvg-logo="https://raw.githubusercontent.com/Fanmingming/live/main/tv/丽水庆元电视台.png" group-title="其他频道",丽水庆元电视台
